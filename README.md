@@ -178,6 +178,12 @@ The source catalog currently covers EPA CAMPD and TRACI. EPA CAMPD CSV/Excel/JSO
 
 Run the backend tests with `pytest`.
 
+## Live Deployment
+
+- **Public URL:** https://epadata-s1b2.onrender.com
+- **Authentication:** None required (open public access).
+- **Note:** Hosted on Render's free tier; initial page load may take 30–50 seconds if the server is waking from inactivity.
+
 ## Acknowledgments
 
 - **ChatGPT (GPT-5.6 Luna)** by OpenAI was used to generate the majority of the codebase
